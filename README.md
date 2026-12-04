@@ -183,6 +183,17 @@ The Streamlit application will open in your browser.
 - Understanding client-server communication
 - Implementing role-based access
 
+- ## Application Screenshots
+
+### Login Page
+![Login Page](screenshot/login.png)
+
+### Trainer Dashboard
+![Trainer Dashboard](screenshot/trainer_dashboard.png)
+
+### Courses Details
+![Courses Details](screenshot/courses_details.png)
+
 ## Author
 
 **Srikanth Bheemagani**
